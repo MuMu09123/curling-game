@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-curling-game-20261228-2125/MuMu09123/curling-game/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 [![reward](https://make.fun/badge/best-curling-game-20261228-2125/MuMu09123/curling-game/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
-House Call — Curling Duel: a complete browser curling game against an AI opponent, with aim, weight, curl, sweeping, hammer, ends and scoring.
+House Call — Curling Duel: a complete browser curling game against an AI opponent, with aim, weight, curl, sweeping, hammer, ends and scoring. Drag to aim, set weight near 59 to stop at the button, and hold to sweep while your stone slides.
 
 ## Run it
 
